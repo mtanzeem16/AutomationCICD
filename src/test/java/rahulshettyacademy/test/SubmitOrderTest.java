@@ -27,6 +27,8 @@ import rahulshettyacademy.pageobjects.ProductCatalogue;
 
 public class SubmitOrderTest extends BaseTest {
 
+// New comments added to test the CICD
+
 	String productName = "ZARA COAT 3";
 	
 	@Test(dataProvider = "getData", groups = {"Purchase"})
